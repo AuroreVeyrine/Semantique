@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sémantique</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <h1>Éléments HTML complémentaires</h1>
+    </header>
+    <main>
+        <h2>Éléments <abbr title="HyperText Markup Language">HTML</abbr> intéressants</h2>
+        <ol>
+            <li><dl><dt>L'élément &lt; button &gt;</dt>
+                    <dd>L'élément HTML &lt;button&gt; est un élément <strong>interactif</strong> qui peut être activé avec une souris, un clavier, 
+                        un doigt, une commande vocale ou tout autre technologie d'assistance. Une fois activé, il peut 
+                        <strong>déclancher une action</strong> tel qu'envoyer un formulaire ou ouvrir une boite de dialogue.
+                        <p>Voici quelques exemples de son utilisation :</p>
+                        <div><pre><code>
+&lt;button type="button"&gt;Ajouter aux favoris&lt;/button&gt;
+
+&lt;button type="submit"&gt;Envoyer le formulaire&lt;/button&gt;
+
+&lt;button type="reset"&gt;Réinitialiser le formulaire&lt;/button&gt;
+                        </code></pre>
+                        <div class="exemple">
+                        <button type="button">Ajouter aux favoris</button>
+                        <button type="submit">Envoyer le formulaire</button>
+                        <button type="reset">Réinitialiser le formulaire</button>
+                        </div>
+                        </div>
+                    </dd>
+                </dl>
+            </li>
+            <li><dl><dt>L'élément &lt; form &gt;</dt>
+                    <dd>L'élément HTML &lt; form &gt; représente un <strong>formulaire</strong> permettant de recueillir des données saisies par l'utilisateur. 
+                        Il <strong>regroupe différents contrôles interactifs</strong> tels que des champs de texte, des boutons, des cases à cocher ou des listes 
+                        déroulantes afin d'envoyer les informations vers un serveur ou de les traiter localement.
+                        <p>Voici un exemple de son utilisation :</p>
+                        <div><pre><code>
+&lt;form action="mailto:test@gmail.com" method="post" enctype="text/plain"&gt;
+    &lt;label for="nom"&gt;Nom :&lt;/label&gt;
+    &lt;input type="text" id="nom" name="nom" required &gt;
+
+    &lt;button type="submit"&gt;Envoyer&lt;/button&gt;
+&lt;/form&gt;
+                        </code></pre>
+                        <form action="mailto:test@gmail.com" method="post" enctype="text/plain" class="exemple">
+                            <label for="nom">Nom :</label>
+                            <input type="text" id="nom" name="nom" required >
+                            <button type="submit">Envoyer</button>
+                        </form></div>
+                    </dd>
+                </dl>
+            </li>
+                        <li><dl><dt>L'élément &lt; progress &gt;</dt>
+                    <dd>L'élément HTML &lt; progress &gt; indique l'<strong>état de complétion</strong> d'une tâche et est généralement représenté par une <strong>barre 
+                        de progression</strong>.
+                        <p>Voici un exemple de son utilisation :</p>
+                        <div><pre><code>
+&lt;progress id="file" max="100" value="70"&gt;70%&lt;/progress&gt;
+                        </code></pre>
+                        <progress id="file" max="100" value="70">70%</progress></div>
+                    </dd>
+                </dl>
+            </li>
+                        <li><dl><dt>L'élément &lt; search &gt;</dt>
+                    <dd>L'élément HTML &lt; search &gt; est un <strong>conteneur</strong> représentant les parties du document ou de l'application avec des contrôles 
+                        de formulaire ou d'autres contenus liés à l'exécution d'une <strong>opération de recherche</strong> ou de filtrage. L'élément &lt; search &gt; 
+                            identifie sémantiquement le but du contenu de l'élément comme ayant des capacités de recherche ou de filtrage. 
+                            La fonctionnalité de recherche ou de <strong>filtrage</strong> peut concerner le site Web ou l'application, la page Web ou le document 
+                            actuel, ou l'ensemble d'Internet ou une sous-section de celui-ci.
+                        <p>Voici un exemple de son utilisation :</p>
+                        <div><pre><code>
+&lt;search&gt;
+    &lt;form action="./search/"&gt;
+        &lt;label for="movie"&gt;Trouver un film&lt;/label&gt;
+        &lt;input type="search" id="movie" name="q"&gt;
+        &lt;button type="submit"&gt;Rechercher&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/search&gt;
+                        </code></pre>
+                        <search class="exemple">
+                            <form action="./recherche">
+                                <label for="movie">Trouver un film</label>
+                                <input type="search" id="movie" name="q">
+                                <button type="submit">Rechercher</button>
+                            </form>
+                        </search></div>
+                    </dd>
+                </dl>
+            </li>
+                        <li><dl><dt>L'élément &lt; var &gt;</dt>
+                    <dd>L'élément HTML &lt; var &gt; représente une <strong>variable</strong> dans une expression <strong>mathématique</strong> 
+                        ou un texte lié à la <strong>programmation</strong>. Son contenu est généralement représenté avec une version italique de la police 
+                        environnante utilisée, toutefois, ce comportement peut dépendre du navigateur utilisé.
+                        <p>Voici un exemple de son utilisation :</p>
+                        <div><pre><code>
+&lt;p&gt;
+    Le volume d'une boîte est &lt;var&gt;l&lt;/var&gt; × &lt;var&gt;w&lt;/var&gt; × &lt;var&gt;h&lt;/var&gt;,
+    où &lt;var&gt;l&lt;/var&gt; représente la longueur,
+    &lt;var&gt;w&lt;/var&gt; la largeur et
+    &lt;var&gt;h&lt;/var&gt; la hauteur de la boîte.
+&lt;/p&gt;
+                        </code></pre>
+                        <p class="exemple">Le volume d'une boîte est <var>l</var> × <var>w</var> × <var>h</var>, où <var>l</var> représente la longueur, 
+                            <var>w</var> la largeur et <var>h</var> la hauteur de la boîte.</p></div>
+                    </dd>
+                </dl>
+            </li>
+        </ol>
+    </main>
+    <footer>
+        <p>Aurore Veyrine - <time datetime="2026-05-29">29/05/2026</time></p>
+        <p>Sources : <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements" target="_blank">Site MDN</a> - 
+            <a href="https://www.magnific.com/fr/vecteurs-libre/code-binaire-style-matriciel-nombres-tombants-numeriques-fond-bleu_24600855.htm#fromView=keyword&page=1&position=0&uuid=616c6451-bfb1-48a2-9c01-88916ea2c5ec&query=Developer+background" target="_blank">Fond</a> - 
+            <a href="https://i.pinimg.com/1200x/fb/65/64/fb6564f2365159f3b6feee7e68157a78.jpg" target="_blank">Bannière</a> - 
+            <a href="https://i.pinimg.com/1200x/fc/0a/ee/fc0aee4f42bb28d0720f5449d7f76a0c.jpg">Titre</a> - 
+            <a href="https://i.pinimg.com/1200x/78/78/ef/7878ef381189802b00b29a5d74bc44b1.jpg" target="_blank">Listes</a>
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+body{
+    background: url(./images/fond.jpg) repeat-y center;
+    background-size: cover;
+    text-align: center;
+    color: aliceblue;
+    margin: 5% 10%;
+}
+
+header{
+    background: url(./images/banniere.png) center;
+    padding: 30px;
+    border-left: solid 1px rgb(160, 160, 189);
+    border-right: solid 1px rgb(160, 160, 189);
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-bottom: 3%;
+}
+
+abbr{
+        text-decoration-color: #00726d;
+}
+
+main{
+    background-color: rgb(160, 160, 189,0.8);
+    margin-bottom: 3%;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+h2{
+    background: url(./images/titre.jpg) right;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 3% 10% 8% 10%;
+}
+
+ol{
+    text-align: left;
+    list-style-type: upper-roman;
+    margin: 0 10% 0 5%;
+}
+
+li{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+li::marker{
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+li>dl>dt{
+    background-color: rgb(240, 248, 255,0.9);
+    background: url(./images/liste.jpg);
+    padding: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-right: 40%;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+dd > strong, dd::first-letter {
+    color: #16605e;
+    font-weight: bold;
+}
+
+dd>div{
+    display: flex;
+    gap: 100px;
+}
+
+.exemple{
+    margin-top: 50px;
+}
+
+progress{
+    margin-top: 30px;
+    width: 200px;
+    height: 20px;
+}
+
+code{
+    color: black;
+}
+
+dd>p::before{
+    content: '⮚ ';
+    color: black;
+}
+
+button{
+    background-color: #18b2b7;
+    border-radius: 20px;
+    padding: 7px;
+    font-weight: bold;
+    color: aliceblue;
+}
+
+label{
+    font-weight: bold;
+    text-shadow: black 1px 1px 1px;
+}
+
+var{
+    color: #18b2b7;
+    font-weight: bold;
+    text-shadow: black 0 0 1px;
+}
+
+footer{
+    background: url(./images/titre.jpg);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 0 150px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border-right: aliceblue 1px solid;
+    border-left: aliceblue 1px solid;
+}
+
+a:link, a:visited{
+    text-decoration: none;
+    color: #18b2b7;
+    font-weight: normal;
+}
+
+a:hover, a:focus, a:active{
+    text-shadow: 0 0 5px aliceblue,
+        0 0 10px aliceblue;
+    color: aqua;
+}
